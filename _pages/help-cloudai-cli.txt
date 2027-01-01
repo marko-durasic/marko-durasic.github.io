@@ -1,0 +1,10 @@
+---
+permalink: /help/cloudai-cli.md
+layout: null
+sitemap: false
+---
+# Check your CloudAI-CLI installation
+
+{% include help/cloudai-cli.md %}
+
+[Web version](https://www.markodurasic.com/help/cloudai-cli/)
