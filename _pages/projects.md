@@ -31,6 +31,7 @@ I also publish and contribute to software around Go, backend systems, cloud engi
 
 I also use this site to document technical ideas, lessons, and experiments as I work through them.
 
+- [Help with my tools](/help/)
 - [Read the blog](/blog/)
 - [About me](/about/)
 

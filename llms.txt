@@ -29,6 +29,11 @@ This personal site intentionally does not publish Marko's employment history or 
 
 The site is Marko's personal technical home for projects, open-source work, writing, learning, and products.
 
+## Tool help
+
+- [Help index](https://www.markodurasic.com/help/)
+- [Check a CloudAI-CLI installation](https://www.markodurasic.com/help/cloudai-cli.md)
+
 ## Profiles
 
 - GitHub: https://github.com/marko-durasic
